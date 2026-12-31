@@ -177,7 +177,11 @@ Tracks a person with a depth camera and pose estimation, then drives the quadrup
 <!-- recent:start -->
 | Repository | Language | Last push |
 |:--|:--|:--|
-| [go2-3d-mapping](https://github.com/Gorilla79/go2-3d-mapping) | - | 2026-12-29 |
+| [go2-3d-mapping](https://github.com/Gorilla79/go2-3d-mapping) | HTML | 2026-12-29 |
+| [probabilistic-robotics-hub](https://github.com/Gorilla79/probabilistic-robotics-hub) | HTML | 2026-12-03 |
+| [robot-operation-platform](https://github.com/Gorilla79/robot-operation-platform) | Python | 2026-09-06 |
+| [so-arm_visualization_and_moveit](https://github.com/Gorilla79/so-arm_visualization_and_moveit) | Python | 2026-07-10 |
+| [go2_hesai_xt16_fast_lio](https://github.com/Gorilla79/go2_hesai_xt16_fast_lio) | C++ | 2026-06-26 |
 <!-- recent:end -->
 
 <sub>⚙️ This list is refreshed every week by a [GitHub Actions workflow](.github/workflows/profile.yml).</sub>
